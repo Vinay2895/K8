@@ -1,0 +1,43 @@
+Prometheus and Grafana using Helm
+
+Introduction to Helm
+Helm is a powerful package manager for Kubernetes, often referred to as the "Kubernetes
+package manager." It streamlines the process of deploying, managing, and scaling applications
+within a Kubernetes cluster by using predefined packages known as "charts."
+
+What is Helm?
+Helm simplifies the deployment and management of applications in Kubernetes by providing the
+
+following features:
+1. Packaging:
+ - Helm uses charts to package Kubernetes applications. A chart is a collection of files that
+describe a related set of Kubernetes resources.
+2. Versioning:
+ - Helm charts support versioning, making it easy to manage and deploy specific versions of
+applications.
+3. Dependency Management:
+ - Helm charts can declare dependencies on other charts, making it easy to manage complex
+applications composed of multiple components.
+4. Configuration Management:
+ - Helm allows users to override default chart configurations with custom values, enabling
+customized deployments.
+5. Release Management:
+ - Helm uses the concept of releases to manage deployments. A release is a specific instance of
+a chart running in a Kubernetes cluster.
+6. Rollbacks:
+ - Helm provides the capability to roll back to previous releases, facilitating easy recovery from
+failed updates or deployments.
+
+Key Components of Helm
+1. Helm Client:
+ - The command-line tool that users interact with to create, install, and manage Helm charts and
+releases.
+2. Helm Chart:
+ - A collection of files that describe a set of Kubernetes resources required to run an application.
+It includes templates, configuration files, and metadata.
+3. Helm Repository:
+ - A collection of charts that can be shared and distributed. Helm repositories can be public or
+private.
+4. Helm Tiller (Helm v2 only):
+ - A server component that runs inside the Kubernetes cluster. Tiller has been removed in Helm
+v3, making Helm more secure by eliminating the need for a cluster-wide server.
