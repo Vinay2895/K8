@@ -15,6 +15,6 @@ helm version --client
 5.Add Helm Repositories
 helm repo add stable https://charts.helm.sh/stable
 
-6.Add Prometheus Helm repo 
+6.Add Prometheus Helm repo  ####Example of adding prometheus to helm repo
 helm repo add prometheus-community https://prometheus-community.github.io/helm-charts
 helm search repo prometheus-community
