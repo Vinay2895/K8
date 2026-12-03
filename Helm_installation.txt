@@ -1,0 +1,20 @@
+############Installation and Configuration Helm
+
+1.Download Helm 3 Installation Script
+curl -fsSL -o get_helm.sh https://raw.githubusercontent.com/helm/helm/master/scripts/get-helm-3
+
+2.Provide Execution Permission to the Script
+sudo chmod 700 get_helm.sh
+
+3.Execute the Script to Install Helm 3
+sudo ./get_helm.sh
+
+4.Verify Helm Installation
+helm version --client
+
+5.Add Helm Repositories
+helm repo add stable https://charts.helm.sh/stable
+
+6.Add Prometheus Helm repo 
+helm repo add prometheus-community https://prometheus-community.github.io/helm-charts
+helm search repo prometheus-community
