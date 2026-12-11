@@ -1,5 +1,7 @@
 eksctl ##K8s
-Create an IAM role and attach a policy. AWS maintains an AWS managed policy or you can create your own custom policy. You can create an IAM role and attach the AWS managed policy with the following command. Replace my-cluster with the name of your cluster. The command deploys an AWS CloudFormation stack that creates an IAM role and attaches the IAM policy to it.
+Create an IAM role and attach a policy. AWS maintains an AWS managed policy or you can create your own custom policy. 
+You can create an IAM role and attach the AWS managed policy with the following command. Replace my-cluster with the name of your cluster.
+The command deploys an AWS CloudFormation stack that creates an IAM role and attaches the IAM policy to it.
 
 
 eksctl create iamserviceaccount \
@@ -13,7 +15,7 @@ eksctl create iamserviceaccount \
 You can skip this step if you do not use a custom KMS key. If you use one for encryption on your Amazon EBS volumes, customize the IAM role as needed. For example, do the following:
 
 Copy and paste the following code into a new kms-key-for-encryption-on-ebs.json file. Replace custom-key-arn with the custom KMS key ARN.
-
+#Policy
 
 {
       "Version":"2012-10-17",
