@@ -17,8 +17,8 @@ spec:
     
       resources:
         requests:
-          cpu: "200m"     # needs at least 0.2 of a CPU core
+          cpu: "250m"     # needs at least 0.2 of a CPU core
           memory: "256Mi" # needs at least 256 MB of RAM
         limits:
-          cpu: "600m"     # can use up to 0.6 CPU core
+          cpu: "550m"     # can use up to 0.6 CPU core
           memory: "512Mi" # can use up to 512 MB of RAMresources:
