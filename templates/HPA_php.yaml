@@ -7,7 +7,7 @@ spec:
   selector:
     matchLabels:
       run: php-apache
-  replicas: 1
+  replicas: 2
   template:
     metadata:
       labels:
@@ -20,9 +20,9 @@ spec:
         - containerPort: 80
         resources:
           requests:
-            cpu: 500m
+            cpu: 600m
           limits:
-            cpu: 1200m
+            cpu: 1300m
 
      
 ---
