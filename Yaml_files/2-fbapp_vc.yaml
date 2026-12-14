@@ -12,7 +12,7 @@ spec:
   selector:
     matchLabels:
       app: facebook 
-  replicas: 3  
+  replicas: 2
   strategy:
     type: RollingUpdate
     rollingUpdate:
