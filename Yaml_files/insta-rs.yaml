@@ -13,7 +13,7 @@ spec:
     matchLabels:
       app: instagram 
 
-  replicas: 2
+  replicas: 3
   template:
     metadata:
       name: insta-pod
